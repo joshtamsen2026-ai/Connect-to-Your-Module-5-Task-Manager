@@ -1,0 +1,14 @@
+# Backend (Backend.py)
+fastapi
+uvicorn>=0.36
+python-multipart
+
+# Frontend (my_frontend.py)
+streamlit>=1.51
+requests
+pandas
+altair
+
+# Type hints for VS Code and mypy only
+types-requests
+pandas-stubs
